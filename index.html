@@ -700,7 +700,7 @@ html.no-gsap .hero{height:100vh}
 .bcards .bcard:nth-child(1){grid-column:span 1}
 
 /* team profiles (streaming-app style) */
-.profs{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(18px,2.6vw,40px);margin-top:10px}
+.profs{display:grid;grid-template-columns:repeat(4,1fr);max-width:960px;margin-inline:auto;gap:clamp(18px,2.6vw,40px);margin-top:10px}
 .prof{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;background:none;border:0;color:var(--cream);cursor:pointer;font:inherit;-webkit-tap-highlight-color:transparent}
 .prof .av{width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;position:relative;outline:3px solid transparent;outline-offset:5px;transition:transform .45s var(--ease),outline-color .3s}
 .prof .av svg{width:100%;height:100%;display:block}
@@ -716,7 +716,7 @@ html.no-gsap .hero{height:100vh}
 .pf .acts{display:flex;gap:10px;justify-content:center;margin-top:24px;flex-wrap:wrap}
 .pf .acts a{padding:11px 18px;border-radius:999px;background:var(--forest);color:var(--cream);font-weight:600;font-size:14px}
 .pf .acts a.l{background:transparent;color:var(--forest);border:1.5px solid rgba(31,61,35,.25)}
-@media (max-width:1100px){.profs{grid-template-columns:repeat(3,1fr);max-width:640px;margin-inline:auto;row-gap:34px}}
+@media (max-width:1100px){.profs{grid-template-columns:repeat(2,1fr);max-width:440px;margin-inline:auto;row-gap:34px}}
 @media (max-width:560px){.profs{gap:18px;row-gap:28px}.prof span{font-size:9.5px;letter-spacing:.08em}}
 .bc-note{color:var(--fg-2);font-size:14px;margin-top:6px}
 
@@ -1351,11 +1351,9 @@ function splitEl(el){
 /* ================= RENDER ================= */
 const TEAM=[
  {n:"Himashree D",t:"Founder & CEO",c:"lettuce",bg:"#C4B870",q:"Started Urban Roots to put fresh, clean lettuce on every Bengaluru table.",p:"+91 90199 62525",e:"himashree@urbanroots.in",wa:"919019962525"},
- {n:"Pavan Krishna",t:"Chief Financial Officer",c:"tomato",bg:"#E9DCC6",q:"Keeps the numbers as crisp as the lettuce.",p:"+91 98450 211xx",e:"pavan@urbanroots.in"},
  {n:"Pooja Kamath",t:"Head Grower",c:"basil",bg:"#8D9C7D",q:"Checks pH and EC every morning so the plants never have a bad day.",p:"+91 98450 211xx",e:"pooja@urbanroots.in"},
  {n:"Vignesh M Shet",t:"Chief Operating Officer",c:"radish",bg:"#F1E9DC",q:"Gets every harvest from rack to doorstep the same day.",p:"+91 98450 211xx",e:"vignesh@urbanroots.in"},
- {n:"Vishal Kulkarni",t:"Chief Marketing Officer",c:"berry",bg:"#D8C9A8",q:"Chief pun officer. Blame him for the lettuce jokes.",p:"+91 98450 211xx",e:"vishal@urbanroots.in"},
- {n:"Yash Raj Goswami",t:"Chief Business Officer",c:"cuke",bg:"#A9B596",q:"Brings Urban Roots to restaurants, hotels and stores.",p:"+91 98450 211xx",e:"yash@urbanroots.in"}];
+ {n:"Vishal Kulkarni",t:"Chief Marketing Officer",c:"berry",bg:"#D8C9A8",q:"Chief pun officer. Blame him for the lettuce jokes.",p:"+91 98450 211xx",e:"vishal@urbanroots.in"}];
 const CHAIN=[
  {t:"Seed",tm:"Day 0",p:"Pelleted seeds sown in clean plugs. No soil, so no soil-borne disease.",img:"x-seeds"},
  {t:"Grow",tm:"Day 7–35",p:"Seedlings move to NFT channels in our polyhouse. pH and EC checked every morning.",img:"bg-nft"},
