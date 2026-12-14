@@ -671,6 +671,14 @@ html.no-gsap .hero{height:100vh}
 .cert .st{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 11px;border-radius:999px;background:var(--mustard-soft);color:var(--forest)}
 .cert.ok{border-style:solid;border-color:var(--forest);background:var(--paper)}
 .cert.ok .st{background:var(--forest);color:var(--cream)}
+.cert .doc{position:relative;overflow:hidden;border:1.5px solid rgba(31,61,35,.22);border-radius:12px;background:#fff;padding:16px 16px 14px;display:flex;flex-direction:column;gap:7px}
+.cert .doc i{display:block;height:7px;border-radius:4px;background:rgba(31,61,35,.12)}
+.cert .doc i.h{height:10px;width:62%;background:rgba(31,61,35,.22);margin:2px auto 6px}
+.cert .doc i.s{width:70%}.cert .doc i.xs{width:42%}
+.cert .doc .sig{display:flex;justify-content:space-between;margin-top:8px}.cert .doc .sig i{width:34%;height:5px}
+.cert .doc em{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-weight:900;font-size:clamp(20px,2vw,28px);letter-spacing:.14em;color:rgba(178,52,40,.55);transform:rotate(-18deg);pointer-events:none}
+.cert .warn{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#A0322A}
+.cert .st.sm{background:#F4DCD7;color:#A0322A}
 
 /* ===== business cards ===== */
 .bcards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
@@ -1123,7 +1131,7 @@ html.no-gsap .hero{height:100vh}
   <div class="wrap">
     <div class="sec-head">
       <div><span class="eyebrow"><b>Quality & certifications</b></span><h2 class="h2 split" style="margin-top:20px">Clean, <em>and checked.</em></h2></div>
-      <p class="lead">Every batch is tested before it leaves the farm. Our licences and certificates will appear here as they are issued.</p>
+      <p class="lead">The documents below are placeholders that show where our licences and test reports will go. None of them is a real certificate yet.</p>
     </div>
     <div class="certs" id="certsGrid"></div>
   </div>
@@ -1208,7 +1216,7 @@ html.no-gsap .hero{height:100vh}
       <div><h4>Farm</h4><ul><li><a href="#how">How we grow</a></li><li><a href="#business">For business</a></li><li><a href="#grow">Grow with us</a></li><li><a href="#farmers">For farmers</a></li><li><a href="#faq">FAQ</a></li></ul></div>
       <div><h4>Say hello</h4><ul id="footContact"></ul></div>
     </div>
-    <div class="fbot"><span>© <span id="yr"></span> Urban Roots. Made with love and zero dirt.</span><span>Photography: Unsplash contributors</span></div>
+    <div class="fbot"><span>© <span id="yr"></span> Urban Roots. Made with love and zero dirt.</span><span>Demo site: certificates shown are samples, not real documents.</span><span>Photography: Unsplash contributors</span></div>
     <div class="giant split" id="giant">urban roots</div>
   </div>
 </footer>
@@ -1376,10 +1384,10 @@ const VIDEOS=[
  {t:"Polyhouse farming in India",c:"Search on YouTube",u:"https://www.youtube.com/results?search_query=polyhouse+farming+India",img:"x-polyhouse"}];
 const CERTS=[
  {t:"Clean Growing Pledge",p:"Self-declared by our founder: no pesticides, daily pH and EC checks, same-day harvest. Our own promise, not a third-party certificate.",ic:'<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/>',own:1},
- {t:"FSSAI food licence",p:"Licence number and certificate will be shown here once issued.",ic:'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>'},
- {t:"Pesticide-residue lab report",p:"Independent lab test results for our produce will be published here.",ic:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/>'},
- {t:"Good Agricultural Practices",p:"GAP certification for our farm, once awarded, will appear here.",ic:'<path d="M12 21v-8M12 13c0-5 3-8 8-9 0 5-3 9-8 9zM12 15c0-4-2.5-6.5-7-7 0 4 2.5 7 7 7z"/>'},
- {t:"Water quality report",p:"Results of our water source testing will be shared here.",ic:'<path d="M12 3s6 7 6 11a6 6 0 01-12 0c0-4 6-11 6-11z"/>'}];
+ {t:"FSSAI food licence",p:"Placeholder only. The real FSSAI licence number and certificate will replace this once issued.",ic:'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>'},
+ {t:"Pesticide-residue lab report",p:"Placeholder only. Results from an accredited lab will replace this once our produce is tested.",ic:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/>'},
+ {t:"Good Agricultural Practices",p:"Placeholder only. A GAP certificate from a certification body will replace this once our farm is audited.",ic:'<path d="M12 21v-8M12 13c0-5 3-8 8-9 0 5-3 9-8 9zM12 15c0-4-2.5-6.5-7-7 0 4 2.5 7 7 7z"/>'},
+ {t:"Water quality report",p:"Placeholder only. A lab report on our water will replace this once testing is done.",ic:'<path d="M12 3s6 7 6 11a6 6 0 01-12 0c0-4 6-11 6-11z"/>'}];
 const ICO={ph:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/>',em:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',ig:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/>',pin:'<path d="M12 21s7-6.2 7-12a7 7 0 00-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/>',wa:'<path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1a4 4 0 01-2-2l1-1-1-2z"/>'};
 const svgI=(k)=>`<svg viewBox="0 0 24 24">${ICO[k]}</svg>`;
 function qrSVG(text){try{const q=qrcode(0,"M");q.addData(text);q.make();const n=q.getModuleCount();let d="";for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(q.isDark(r,c))d+=`M${c} ${r}h1v1h-1z`;return `<svg viewBox="0 0 ${n} ${n}" shape-rendering="crispEdges"><path d="${d}" fill="#1F3D23"/></svg>`;}catch(e){return "";}}
@@ -1387,7 +1395,7 @@ function renderNew(){
   $("#chTrack").innerHTML=CHAIN.map((c,i)=>`<div class="ch-card"><div class="ph"><span class="n">${String(i+1).padStart(2,"0")}</span><span class="tm">${c.tm}</span><img src="img/${c.img}${SM&&(c.img.startsWith("bg-")||c.img==="x-truck")?"-m":""}.webp" alt="${c.t}" loading="lazy" decoding="async"></div><b>${c.t}</b><p>${c.p}</p></div>`).join("");
   $("#guides").innerHTML=GUIDES.map((g,i)=>`<button class="guide" data-guide="${i}" data-cursor="Read"><div class="ph"><img src="img/${g.img}.webp" alt="" loading="lazy"><span class="rt">${g.r}</span></div><b>${g.t}</b><span class="d">${g.d}</span></button>`).join("");
   $("#videos").innerHTML=VIDEOS.map(v=>`<a class="video" href="${v.u}" target="_blank" rel="noopener" data-cursor="Watch"><div class="ph"><img src="img/${v.img}.webp" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span><span class="yt">YouTube ↗</span></div><b>${v.t}</b><span class="c">${v.c}</span></a>`).join("");
-  $("#certsGrid").innerHTML=CERTS.map(c=>`<div class="cert ${c.own?"ok":""}"><div class="ic"><svg viewBox="0 0 24 24">${c.ic}</svg></div><b>${c.t}</b><p>${c.p}</p><span class="st">${c.own?"Signed by Himashree D, Founder":"Coming soon"}</span></div>`).join("");
+  $("#certsGrid").innerHTML=CERTS.map(c=>`<div class="cert ${c.own?"ok":""}"><div class="ic"><svg viewBox="0 0 24 24">${c.ic}</svg></div><b>${c.t}</b>${c.own?"":`<div class="doc" aria-hidden="true"><i class="h"></i><i></i><i class="s"></i><i></i><i class="xs"></i><div class="sig"><i></i><i></i></div><em>SAMPLE</em></div><span class="warn">Sample – not a real certificate</span>`}<p>${c.p}</p><span class="st ${c.own?"":"sm"}">${c.own?"Signed by Himashree D, Founder":"Sample · not issued"}</span></div>`).join("");
   $("#profs").innerHTML=TEAM.map((m,i)=>`<button class="prof" data-prof="${i}" data-cursor="Hello"><div class="av">${CHAR(m.c,m.bg)}</div><b>${m.n}</b><span>${m.t.startsWith("Chief")?"C"+m.t.split(" ")[1][0]+"O":m.t}</span></button>`).join("");
   const wa=(t)=>`https://wa.me/${BRAND.whatsapp}?text=${encodeURIComponent(t)}`;
   $("#supCh").innerHTML=[["wa","WhatsApp support",BRAND.phone,wa("Hi Urban Roots support, I need help with ")],["ph","Call us",BRAND.phone,"tel:"+BRAND.phone.replace(/\s/g,"")],["em","Email",BRAND.email,"mailto:"+BRAND.email],["pin","Visit the farm",BRAND.address,"https://maps.google.com/?q="+encodeURIComponent("JP Nagar, Bengaluru")]]
